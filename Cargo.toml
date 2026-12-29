@@ -1,6 +1,6 @@
 [package]
 name = "atlas-072-firefly-synth-2"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Deep semi-modular synth & FX (re-licensed GPL-3.0 → MIT in v2)"
