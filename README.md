@@ -1,10 +1,16 @@
 # atlas-072-firefly-synth-2
 
-Deep semi-modular synth & FX (re-licensed GPL-3.0 → MIT in v2)
+**Patch current** · Route modulation across oscillators and filters.
+
+![Atlas 072 Patch current CLAP editor with Pulse, Filter, LFO and Echo controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [sjoerdvankreel/firefly-synth-2](https://github.com/sjoerdvankreel/firefly-synth-2) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Deep semi-modular synth & FX (re-licensed GPL-3.0 → MIT in v2)
 
 ## Download (Linux & macOS CLAP)
 
